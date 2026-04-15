@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background:#0f172a; 
+    color: white;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: #020617;
+}
+
+nav h1 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    gap: 60px;                 
+    padding: 80px 60px;
+    flex-wrap: wrap;
+    background: linear-gradient(135deg);
+    text-align: left;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero-text span {
+    color: #38bdf8;
+}
+
+.tagline {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #cbd5f5;
+}
+
+.hero-desc {
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.hero-img-box {
+    background: linear-gradient(135deg);
+    padding: 6px;
+    border-radius: 20px;
+}
+
+.hero-img-box img {
+    width: 200px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.about-box {
+    max-width: 700px;
+    margin: auto;
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+
+.skills span {
+    display: inline-block;
+    background: #1e293b;
+    margin: 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+
+.photos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    width: 260px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #cbd5f5;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+#achievement .card {
+    margin: auto;
+}
+
+
+.resume-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+
+footer {
+    background: #020617;
+    padding: 10px;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+
+<nav>
+    <h1>My Portfolio</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievement">Achievement</a>
+        <a href="#photos">Presentations</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>Hi, I'm <span>Nanditha</span> </h2>
+        <p class="tagline">B.Tech IT Student | Web Developer </p>
+        <p class="hero-desc">
+            Passionate about building attractive websites and presenting innovative ideas.
+           
+        </p>
+        <a href="#achievement" class="hero-btn">View My Achievement</a>
+    </div>
+
+    <div class="hero-img-box">
+        <img src="images/me.jpg">
+    </div>
+</div>
+
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-box">
+       <p>
+    I am a passionate B.Tech IT student with strong interest in 
+    <b>Web Development</b> and designing attractive user-friendly websites. 
+    
+
+    Along with development, I actively participate in paper presentations 
+    and technical events where I confidently present my ideas and innovations.
+
+    I am always eager to learn new technologies and improve my skills 
+    to grow as a developer.
+</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Javascipt</span>
+        <span>C</span>
+        <span>python</span>
+        <span>Data Structures</span>
+    </div>
+</section>
+
+
+<section id="achievement">
+    <h2>My Achievement</h2>
+    <div class="card">
+        <img src="images/achievement.jpg">
+        <h3>Research Paper Presentation - 3rd Prize 🏆</h3>
+        <p>Third place in Domain focused technical innovation competition.</p>
+    </div>
+</section>
+
+
+<section id="photos">
+    <h2>My Presentation Moments</h2>
+
+    <div class="photos">
+        <div class="card">
+            <img src="images/pic1.jpg">
+            
+            <p>Presented ideas at Theervuthon conducted by PSG College of Arts and Science</p>
+        </div>
+
+        <div class="card">
+            <img src="images/pic2.jpg">
+            <p>Presented ideas at convergence 2k26,a National level Symposium</p>
+            <p></p>
+        </div>
+
+        <div class="card">
+            <img src="images/pic3.jpg">
+            
+            <p>Presented ideas at Smart Idea hackathon 2025</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="resume">
+    <h2>My Resume</h2>
+    
+    <a href="resume.pdf" target="_blank" class="resume-btn">📄 View Resume</a>
+</section>
+
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: nandithadhanapal1@gmail.com</p>
+    <p class="contact">LinkedIn: <a href="https://www.linkedin.com/in/nanditha-dhanapal-b873b3356?utm_source=share_via&utm_content=profile&utm_medium=member_android">Nanditha Dhanapal</a></p>
+</section>
+
+
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+</body>
+</html>
